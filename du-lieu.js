@@ -11,6 +11,7 @@ var nhomTaiLieu = [
 ];
 var taiLieu = [
   /* Ví dụ: { nhom: "vsat", ten: "Tên tài liệu", mota: "Mô tả một dòng", file: "vsat/ten-file.pdf" } */
+  { nhom: "vsat", ten: "Đề minh họa V-SAT môn Toán 2025", mota: "Đề thi minh họa bài thi đánh giá đầu vào đại học trên máy tính, môn Toán, 90 phút. Nguồn: Trường Đại học Cần Thơ công bố.", file: "vsat/de-minh-hoa-toan-2025.pdf" }
 ];
 var tinTuc = [
   { ngay: "2026-12-07",
