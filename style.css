@@ -216,3 +216,18 @@ footer{text-align:center;color:var(--muted);font-size:.875rem;padding:20px 18px 
 .empty{color:var(--muted)}
 @media (min-width:720px){.hub{grid-template-columns:1fr 1fr}}
 @media (prefers-reduced-motion:reduce){.hub-item{transition:none}.hub-item:hover{transform:none}}
+
+/* bai tin */
+.post-img{display:block;margin:10px 0 14px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+.post-img img{width:100%;height:auto}
+.post h4{color:var(--indigo);font-size:1.0625rem;margin:16px 0 6px}
+.post p{margin-bottom:10px}
+.post ul{margin:0 0 10px;padding-left:20px;color:var(--muted)}
+.post li{margin-bottom:6px}
+.post .note{font-size:.9375rem;font-style:italic}
+.tbl-wrap{overflow-x:auto;margin:6px 0 14px;border:1px solid var(--line);border-radius:14px}
+.post table{border-collapse:collapse;width:100%;min-width:300px;font-size:.9375rem}
+.post th{background:var(--g-hot);color:#fff;text-align:left;padding:10px 12px;font-weight:700}
+.post td{padding:10px 12px;border-top:1px solid var(--line);color:var(--ink)}
+.post tr:nth-child(even) td{background:#f4f9ff}
+.post td:first-child,.post th:first-child{width:48px;text-align:center}

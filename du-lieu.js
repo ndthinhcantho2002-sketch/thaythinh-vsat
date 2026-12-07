@@ -13,5 +13,30 @@ var taiLieu = [
   /* Ví dụ: { nhom: "vsat", ten: "Tên tài liệu", mota: "Mô tả một dòng", file: "vsat/ten-file.pdf" } */
 ];
 var tinTuc = [
-  /* Ví dụ: { ngay: "2026-12-07", tieude: "Tiêu đề", noidung: "Nội dung ngắn" } */
+  { ngay: "2026-12-07",
+    tieude: "Lịch thi V-SAT 2027 tại Đại học Cần Thơ: 8 đợt thi, từ tháng 12/2026 đến tháng 7/2027",
+    tomtat: "Đại học Cần Thơ công bố 8 đợt thi V-SAT 2027. Đợt 1 thi ngày 25 đến 27/12/2026, hạn đăng ký đến 17/12/2026.",
+    hinh: "hinh/lich-thi-vsat-2027.webp",
+    alt: "Lịch tổ chức kỳ thi V-SAT 2027 của Đại học Cần Thơ: 8 đợt thi từ tháng 12/2026 đến tháng 7/2027",
+    khoi: [
+      { p: "Đại học Cần Thơ đã công bố lịch tổ chức kỳ thi V-SAT 2027 gồm 8 đợt thi, từ tháng 12/2026 đến tháng 7/2027. Các em lớp 12 xem lịch bên dưới để chọn đợt phù hợp." },
+      { bang: [["Đợt","Ngày thi","Thời gian đăng ký"],
+        ["1","25 đến 27/12/2026","05/12 đến 17/12/2026"],
+        ["2","15 đến 17/01/2027","15/12/2026 đến 04/01/2027"],
+        ["3","26 đến 28/02/2027","18/01 đến 14/02/2027"],
+        ["4","18 đến 21/03/2027","15/02 đến 06/03/2027"],
+        ["5","07 đến 11/04/2027","08/03 đến 24/03/2027"],
+        ["6","12 đến 16/05/2027","25/03 đến 28/04/2027"],
+        ["7","15 đến 20/06/2027","10/05 đến 02/06/2027"],
+        ["8","30/06 đến 04/07/2027","06/06 đến 20/06/2027"]] },
+      { p: "Địa điểm thi: Khu II, Đại học Cần Thơ, đường 3/2, phường Ninh Kiều, thành phố Cần Thơ." },
+      { p: "Đăng ký dự thi trực tuyến tại vsat.ctu.edu.vn." },
+      { tieude: "Lưu ý từ nhà trường" },
+      { ul: ["Lịch thi cá nhân được công bố trước ngày thi đầu tiên 3 ngày.",
+             "Mỗi đợt nên đăng ký tối đa 6 môn.",
+             "Lệ phí thi: môn Ngữ văn 240.000 đồng/môn/lượt thi; các môn còn lại 170.000 đồng/môn/lượt thi.",
+             "Liên hệ tuyển sinh: tuyensinh@ctu.edu.vn, điện thoại 0292 3872 728 hoặc 0886 689 922."] },
+      { ghichu: "Nguồn: lịch thi do Đại học Cần Thơ công bố. Các em kiểm tra lại thông tin mới nhất tại vsat.ctu.edu.vn trước khi đăng ký." },
+      { p: "Em cần thầy tư vấn lộ trình ôn V-SAT? Nhắn Zalo 0789628252." }
+    ] }
 ];
