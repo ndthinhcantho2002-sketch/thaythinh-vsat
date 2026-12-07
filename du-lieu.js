@@ -12,6 +12,8 @@ var nhomTaiLieu = [
 var taiLieu = [
   /* Ví dụ: { nhom: "vsat", ten: "Tên tài liệu", mota: "Mô tả một dòng", file: "vsat/ten-file.pdf" } */
   { nhom: "vsat", ten: "Đề minh họa V-SAT môn Toán 2025", mota: "Đề thi minh họa bài thi đánh giá đầu vào đại học trên máy tính, môn Toán, 90 phút. Nguồn: Trường Đại học Cần Thơ công bố.", file: "vsat/de-minh-hoa-toan-2025.pdf" },
+  { nhom: "vsat", ten: "Đề thi thử V-SAT số 1 – Môn Toán", mota: "Đề luyện thi V-SAT môn Toán, 90 phút, có bảng đáp án. Biên soạn: thầy Nguyễn Đức Thịnh.", file: "vsat/de-thi-thu-vsat-so-01.pdf" },
+  { nhom: "vsat", ten: "Đề thi thử V-SAT số 2 – Môn Toán", mota: "Đề luyện thi V-SAT môn Toán, 90 phút, có bảng đáp án. Biên soạn: thầy Nguyễn Đức Thịnh.", file: "vsat/de-thi-thu-vsat-so-02.pdf" },
   { nhom: "de-thi-thpt", ten: "Đề khởi động số 1 – Ôn thi tốt nghiệp THPT", mota: "Đề 3 phần theo dạng thi tốt nghiệp THPT, có bảng đáp án. Biên soạn: thầy Nguyễn Đức Thịnh.", file: "de-thi-thpt/de-khoi-dong-so-01.pdf" },
   { nhom: "de-thi-thpt", ten: "Đề khởi động số 2 – Ôn thi tốt nghiệp THPT", mota: "Đề 3 phần theo dạng thi tốt nghiệp THPT, có bảng đáp án. Biên soạn: thầy Nguyễn Đức Thịnh.", file: "de-thi-thpt/de-khoi-dong-so-02.pdf" },
   { nhom: "de-thi-thpt", ten: "Đề khởi động số 3 – Ôn thi tốt nghiệp THPT", mota: "Đề 3 phần theo dạng thi tốt nghiệp THPT, có bảng đáp án. Biên soạn: thầy Nguyễn Đức Thịnh.", file: "de-thi-thpt/de-khoi-dong-so-03.pdf" },
