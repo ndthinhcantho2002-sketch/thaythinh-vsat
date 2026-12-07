@@ -45,7 +45,9 @@ h2{font-size:1.5rem;line-height:1.3;font-weight:800;color:var(--indigo);margin:6
 .top{position:sticky;top:0;z-index:50;background:linear-gradient(90deg,rgba(11,42,122,.96),rgba(29,78,216,.96));backdrop-filter:blur(10px);box-shadow:0 4px 18px -8px rgba(11,42,122,.5)}
 .top .wrap{display:flex;align-items:center;min-height:58px}
 .brand{color:#fff;font-weight:800;text-decoration:none;font-size:1.0625rem;display:flex;align-items:center;gap:10px;min-height:44px}
-.dot{width:12px;height:12px;border-radius:50%;background:var(--g-warm);flex:none;box-shadow:0 0 0 4px rgba(125,211,252,.28)}
+.dot{width:12px;height:12px;border-radius:50%;background:#39ff6a;flex:none;box-shadow:0 0 10px 2px rgba(57,255,106,.85),0 0 0 4px rgba(57,255,106,.4);animation:online 2s ease-out infinite}
+@keyframes online{0%{box-shadow:0 0 10px 2px rgba(57,255,106,.85),0 0 0 0 rgba(57,255,106,.9)}70%,100%{box-shadow:0 0 10px 2px rgba(57,255,106,.85),0 0 0 9px rgba(57,255,106,0)}}
+@media (prefers-reduced-motion:reduce){.dot{animation:none}}
 
 /* hero */
 .hero{
